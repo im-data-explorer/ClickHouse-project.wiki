@@ -13,3 +13,6 @@ yc compute instance create \
 sudo su
 ssh yc-user@ <публичный ip>
 
+![image](https://github.com/user-attachments/assets/c84671ae-052e-4d7a-a8bb-3a2531408258)
+
+
