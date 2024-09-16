@@ -16,6 +16,9 @@ docker
 ### Add Docker's official GPG key:
 sudo apt-get update
 sudo apt-get install ca-certificates curl
+
+![image](https://github.com/user-attachments/assets/5dc097df-37b6-469d-a3e4-71eba9ddfe13)
+
 sudo install -m 0755 -d /etc/apt/keyrings
 sudo curl -fsSL https://download.docker.com/linux/ubuntu/gpg -o /etc/apt/keyrings/docker.asc
 sudo chmod a+r /etc/apt/keyrings/docker.asc
