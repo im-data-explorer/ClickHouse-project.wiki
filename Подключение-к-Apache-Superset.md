@@ -17,7 +17,7 @@ docker
 sudo apt-get update
 sudo apt-get install ca-certificates curl
 
-![image](https://github.com/user-attachments/assets/5dc097df-37b6-469d-a3e4-71eba9ddfe13)
+
 
 sudo install -m 0755 -d /etc/apt/keyrings
 sudo curl -fsSL https://download.docker.com/linux/ubuntu/gpg -o /etc/apt/keyrings/docker.asc
@@ -48,3 +48,6 @@ sudo docker exec -it superset superset fab create-admin \
 sudo docker exec -it superset superset db upgrade
 sudo docker exec -it superset superset load_examples
 sudo docker exec -it superset superset init
+
+
+![image](https://github.com/user-attachments/assets/5dc097df-37b6-469d-a3e4-71eba9ddfe13)
