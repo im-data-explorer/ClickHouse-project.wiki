@@ -2,6 +2,8 @@
 ![изображение](https://github.com/user-attachments/assets/9b4b19c7-f0f4-4f79-ad02-e641a19cd24e)
 
 
+***
+
 SELECT toStartOfHour(toDateTime(`d`)) AS `d_8277e0`,
        max(`uniqExact(UserID)`) AS `количество уникальных посетителей по часам_5e2b43`
 FROM
@@ -78,3 +80,5 @@ FROM
    order by cnt desc
    limit 10) AS `virtual_table`
 LIMIT 1000;
+
+***
